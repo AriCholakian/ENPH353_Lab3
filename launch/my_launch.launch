@@ -8,4 +8,11 @@
   <include file="$(find enph353_ros_lab)/launch/robot.launch">
     <arg name="init_pose" value="-x 0.0 -y 0.1 -z 1.0 -R 0.0 -P 0.0 -Y 0.0"/>
   </include>
+  <node name="talker" pkg="enph353_ros_lab" type="talker.py"/>
+  <node name="listener" pkg="enph353_ros_lab" type="listener.py"/>
+  
+    <!-- Line Follower Node -->
+    <node name="line_follower" pkg="enph353_ros_lab" type="line_follower.py"/>
+    <node name="image_view" pkg="rqt_image_view" type="rqt_image_view" />
+
 </launch>
